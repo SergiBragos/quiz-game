@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!--Pantalla 1: Inici-->
+    <div class="screen active" id="start-screen">
+      <h1>Quiz Time!</h1>
+      <p>10 preguntes de test amb 4 opcions. Vigila que els errors resten!</p>
+      <p>1 encert: 1 punt</p>
+      <p>1 error: -0,33 punts</p>
+      <button id="start-btn" class="no-ans-btn">Start Quiz!</button>
+    </div>
+
+    <!--Pantalla 2: Preguntes-->
+    <div class="screen" id="quiz-screen">
+      <div class="quiz-header">
+        <h2 id="question-text">Question goes here</h2>
+        <div class="quiz-info">
+          <p>Question <span id="current-question">0</span> of <span id="total-questions">5</span></p>
+          <p>Score: <span id="score">0</span></p>
+        </div>
+        <div id="answers-container" class="answers-container">
+          <!-- Answer buttons will be dynamically added here with js code at some point-->
+        </div>
+        <div class="progress-bar">
+          <div id="progress" class="progress"></div>
+        </div>
+      </div>
+    </div>
+
+    <!--Pantalla 3: Resultats-->
+    <div class="screen" id="result-screen">
+      <h1>Quiz Results</h1>
+      <div class="result-info">
+        <p>You scored <span id="final-score">0</span> out of <span id="max-score"> 5</span></p>
+        <div id="result-message">Good job!</div>
+      </div>
+      <div>
+        <button id="restart-btn" class="no-ans-btn">Restart quiz</button>
+      </div>  
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
